@@ -1,0 +1,19 @@
+Local test run supplied by Saeid Moradi in the project conversation.
+CUDA 12.8, PyTorch 2.11.0+cu128, RTX 5060 Laptop GPU.
+Command: python3 -m unittest discover -s tests -v
+
+test_backward (test_correctness.TestActivation.test_backward) ... ok
+test_invalid_inputs (test_correctness.TestActivation.test_invalid_inputs) ... ok
+test_launch_settings (test_correctness.TestActivation.test_launch_settings) ... ok
+test_misaligned_contiguous (test_correctness.TestActivation.test_misaligned_contiguous) ... ok
+test_nondefault_stream (test_correctness.TestActivation.test_nondefault_stream) ... ok
+test_shapes_and_dtypes (test_correctness.TestActivation.test_shapes_and_dtypes) ... ok
+test_vector_gradient (test_correctness.TestActivation.test_vector_gradient) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.651s
+
+OK
+
+The native extension also compiled and linked successfully on that GPU environment.
+This is a record of the user-reported run, not a fresh execution in the documentation workspace.

@@ -1,0 +1,5 @@
+# Install a CUDA-enabled PyTorch build matching your local toolkit first.
+setuptools
+wheel
+ninja
+matplotlib

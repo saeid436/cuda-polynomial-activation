@@ -1,0 +1,4 @@
+report,runtime_rows,kernel_rows,memcpy_rows,nvtx_rows,launch_calls,launch_total_us,launch_mean_us
+polynomial_systems,0,0,0,0,0,0,0
+polynomial_systems_new,41221,0,0,0,40906,485552.396,11.869955409964309
+polynomial_clean_env,41221,0,0,0,40906,546928.471,13.37037283039163

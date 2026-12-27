@@ -1,0 +1,36 @@
+section,metric,value,unit
+Launch,Block size,64,threads
+Launch,Grid size,832,blocks
+Launch,SM count,26,SM
+Launch,Registers per thread,26,registers/thread
+Launch,Waves per SM,1.33,waves
+Launch,Static shared memory,0,bytes
+Launch,Dynamic shared memory,0,bytes
+Occupancy,Theoretical occupancy,100,%
+Occupancy,Achieved occupancy,79.89,%
+Occupancy,Achieved active warps per SM,38.35,warps
+Occupancy,Theoretical active warps per SM,48,warps
+Speed of Light,Duration,20.06,us
+Speed of Light,SM frequency,890.57,MHz
+Speed of Light,DRAM throughput,69.64,%
+Speed of Light,L1/TEX throughput,66.70,%
+Speed of Light,L2 throughput,35.84,%
+Speed of Light,SM compute throughput,27.58,%
+Memory,Reported memory throughput,199.62,GB/s
+Memory,L1/TEX hit rate,0,%
+Memory,L2 hit rate,0.25,%
+Memory,Spill requests,0,requests
+Scheduler,Active warps per scheduler,9.19,warps
+Scheduler,Eligible warps per scheduler,0.52,warps
+Scheduler,Issued warps per scheduler,0.24,warps/cycle
+Scheduler,Cycles with eligible warps,23.83,%
+Scheduler,Cycles without eligible warps,76.17,%
+Warp state,Long scoreboard stall share,81.1,%
+Warp state,Long scoreboard cycles,31.3,cycles
+Warp state,Cycles per issued instruction,38.57,cycles
+Compute,Issue slots busy,20.08,%
+Source,Branch efficiency,100,%
+Source,Divergent branches,0,branches
+Instructions,Executed instructions,373702,instructions
+Instructions,Fused FP32 instructions,31250,instructions
+Instructions,Non-fused FP32 instructions,31250,instructions

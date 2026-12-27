@@ -1,0 +1,45 @@
+{
+  "config": {
+    "sizes": [
+      1000000
+    ],
+    "threads": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "blocks_per_sm": [
+      32
+    ],
+    "variants": [
+      "eager",
+      "scalar",
+      "vector4",
+      "compiled",
+      "triton"
+    ],
+    "dtype": "float32",
+    "warmup": 100,
+    "iterations": 1000,
+    "repeats": 7,
+    "seed": 0,
+    "device": 0,
+    "output": "results/runs"
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "compute_capability": [
+    12,
+    0
+  ],
+  "sm_count": 26,
+  "total_memory_bytes": 8546484224,
+  "torch": "2.11.0+cu128",
+  "torch_cuda": "12.8",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Fri_Feb_21_20:23:50_PST_2025\nCuda compilation tools, release 12.8, V12.8.93\nBuild cuda_12.8.r12.8/compiler.35583870_0",
+  "driver": "581.34",
+  "git_revision": "79681bfd003d403170dd93c0436c6f2a45cb390f",
+  "timing": "unprofiled expected; batched stream events and synchronized wall time"
+}
